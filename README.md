@@ -46,7 +46,8 @@ Os projetos abaixo representam iniciativas independentes e produtos em desenvolv
 ### CareNexus — Gestão e automação
 Plataforma orientada à gestão de processos de atendimento, integração entre serviços e automação de fluxos operacionais.
 
-**Áreas técnicas:** Python, FastAPI, APIs, PostgreSQL e integração de serviços.
+**Áreas técnicas:** Python, FastAPI, APIs, PostgreSQL e integração de serviços.  
+📄 [Ler estudo de caso público](./case-studies/carenexus.md)
 
 ### RPG Character VTT — Virtual Tabletop
 Plataforma para gerenciamento de personagens e sessões de RPG, com interface interativa e recursos de comunicação em tempo real.
