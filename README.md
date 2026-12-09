@@ -58,7 +58,8 @@ Plataforma para gerenciamento de personagens e sessões de RPG, com interface in
 ### FTECH / EngDiag — Gestão de engenharia diagnóstica
 Solução para organização de informações técnicas, gerenciamento de processos e documentação de engenharia.
 
-**Áreas técnicas:** Python, FastAPI, React, TypeScript e banco de dados relacional.
+**Áreas técnicas:** Python, FastAPI, React, TypeScript e banco de dados relacional.  
+📄 [Ler estudo de caso público](./case-studies/ftech-engdiag.md)
 
 ### Deven Wealth — Gestão financeira
 Aplicação desktop para organização financeira, importação e processamento de dados e armazenamento local.
