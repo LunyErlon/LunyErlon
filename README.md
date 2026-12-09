@@ -52,7 +52,8 @@ Plataforma orientada à gestão de processos de atendimento, integração entre 
 ### RPG Character VTT — Virtual Tabletop
 Plataforma para gerenciamento de personagens e sessões de RPG, com interface interativa e recursos de comunicação em tempo real.
 
-**Áreas técnicas:** Python, FastAPI, MySQL, React.js e WebSockets.
+**Áreas técnicas:** Python, FastAPI, MySQL, React.js e WebSockets.  
+📄 [Ler estudo de caso público](./case-studies/rpg-character-vtt.md)
 
 ### FTECH / EngDiag — Gestão de engenharia diagnóstica
 Solução para organização de informações técnicas, gerenciamento de processos e documentação de engenharia.
