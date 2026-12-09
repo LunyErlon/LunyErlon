@@ -1,7 +1,7 @@
 # Deven Wealth — Estudo de Caso
 
 > **Aplicação desktop para gestão de finanças pessoais e carteira de investimentos**  
-> Projeto público e independente · Python / PyQt6 · Offline-first
+> Projeto pessoal, público e não comercial · Python / PyQt6 · Offline-first
 
 O **Deven Wealth** é uma aplicação desktop desenvolvida em Python para reunir controle financeiro pessoal, acompanhamento de carteira de investimentos e análise de rendimentos em um único ambiente local.
 
