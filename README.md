@@ -62,9 +62,10 @@ Solução para organização de informações técnicas, gerenciamento de proces
 📄 [Ler estudo de caso público](./case-studies/ftech-engdiag.md)
 
 ### Deven Wealth — Gestão financeira
-Aplicação desktop para organização financeira, importação e processamento de dados e armazenamento local.
+Aplicação desktop pública para organização financeira, importação e processamento de dados, gestão de carteira e armazenamento local protegido.
 
-**Áreas técnicas:** Python, PyQt6, SQLite e criptografia aplicada ao armazenamento local.
+**Áreas técnicas:** Python, PyQt6, SQLite e criptografia aplicada ao armazenamento local.  
+📄 [Ler estudo de caso público](./case-studies/deven-wealth.md) · [Ver código-fonte](https://github.com/LunyErlon/deven_wealth)
 
 ---
 
