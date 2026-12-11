@@ -43,12 +43,11 @@ Minha trajetória em Engenharia Civil e Gestão de TI fortaleceu minha capacidad
 
 Os projetos abaixo representam iniciativas independentes e produtos em desenvolvimento. As descrições apresentam seus objetivos e desafios técnicos sem divulgar código-fonte, credenciais, dados de usuários ou detalhes comerciais proprietários.
 
-### CareNexus — Gestão e automação
-Plataforma orientada à gestão de processos de atendimento, integração entre serviços e automação de fluxos operacionais.
+### CareNexus — Atendimento e automação via WhatsApp
+Plataforma em desenvolvimento para consultórios de psicologia, com Backend FastAPI, fluxos de triagem e agendamento via WhatsApp (Meta Cloud API / Evolution API), painel administrativo e integração com Supabase / PostgreSQL. O estudo de caso diferencia os fluxos persistidos dos componentes ainda em simulação.
 
-**Áreas técnicas:** Python, FastAPI, APIs, PostgreSQL e integração de serviços.  
+**Áreas técnicas:** Python, FastAPI, webhooks, máquinas de estado, PostgreSQL, Docker e Linux.  
 📄 [Ler estudo de caso público](./case-studies/carenexus.md)
-
 ### RPG Character VTT — Virtual Tabletop
 Plataforma para gerenciamento de personagens e sessões de RPG, com interface interativa e recursos de comunicação em tempo real.
 
